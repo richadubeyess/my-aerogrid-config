@@ -3,7 +3,7 @@ server:
 spring:
 
   datasource:
-    url: jdbc:mysql://localhost:3306/yt_airline_booking_db
+    url: jdbc:mysql://localhost:3306/aerogrid_booking_db
     username: root
     password: Richa@123
 
